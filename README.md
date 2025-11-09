@@ -2,6 +2,8 @@
 
 This Docker image contains DBT Core configured to work with Amazon Redshift. The image automatically downloads a DBT project from GitHub and executes it.
 
+The ideia is to launch the container using Apache Airflow.
+
 ## Required Environment Variables
 
 The following environment variables are required for Redshift connection:
